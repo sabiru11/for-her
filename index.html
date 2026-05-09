@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Favorite Person ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom,#020617,#0f172a);
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    margin:auto;
+    padding:40px 20px;
+    text-align:center;
+    position:relative;
+    z-index:2;
+}
+
+h1{
+    font-size:3rem;
+    margin-top:40px;
+    margin-bottom:20px;
+    animation:fade 2s ease;
+}
+
+.subtitle{
+    opacity:0.8;
+    line-height:1.8;
+    animation:fade 3s ease;
+}
+
+.card{
+    margin-top:40px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:25px;
+    padding:30px;
+    backdrop-filter:blur(10px);
+    line-height:2;
+    animation:fadeUp 2s ease;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 28px;
+    border:none;
+    border-radius:999px;
+    background:#ff4d6d;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#hiddenMessage{
+    display:none;
+    margin-top:25px;
+    animation:fade 1s ease;
+    color:#ffd6dd;
+}
+
+.music{
+    margin-top:50px;
+}
+
+iframe{
+    border:none;
+    border-radius:20px;
+    width:100%;
+    max-width:350px;
+    height:80px;
+}
+
+.letter{
+    margin-top:50px;
+    text-align:left;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:35px;
+    border-radius:25px;
+    line-height:2;
+    animation:fadeUp 2.5s ease;
+}
+
+.letter h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#ff4d6d;
+    opacity:0.5;
+    animation:float linear infinite;
+    z-index:1;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:0.7;
+    }
+
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    overflow:hidden;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    opacity:0.7;
+    animation:blink 2s infinite ease-in-out;
+}
+
+@keyframes blink{
+    0%,100%{
+        opacity:0.2;
+    }
+
+    50%{
+        opacity:1;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+    <h1>Hai Cipa ❤️</h1>
+
+    <p class="subtitle">
+        aku bikin ini khusus buat orang paling favorit di hidup aku.<br>
+        mungkin sederhana...<br>
+        tapi perasaan aku ke kamu ga pernah sederhana.
+    </p>
+
+    <div class="card">
+
+        aku ga tau gimana cara jelasin semuanya dengan sempurna.<br>
+        tapi sejak kamu hadir,<br>
+        hidup aku rasanya berubah pelan-pelan jadi lebih hangat.<br><br>
+
+        kamu bikin aku nyaman.<br>
+        kamu bikin hari buruk terasa lebih ringan.<br>
+        bahkan cuma ngobrol sama kamu aja bisa bikin aku senyum sendiri kayak orang aneh 😭<br><br>
+
+        dan jujur...<br>
+        aku takut kehilangan kamu.
+
+        <br><br>
+
+        <button onclick="showLove()">
+            pencet ini yaa
+        </button>
+
+        <div id="hiddenMessage">
+
+            kalau suatu hari nanti kamu capek sama dunia,<br>
+            aku harap kamu inget kalau masih ada aku di sini.<br><br>
+
+            aku bakal selalu dukung kamu.<br>
+            selalu bangga sama kamu.<br>
+            dan selalu sayang sama kamu 🤍
+
+        </div>
+
+    </div>
+
+    <div class="music">
+
+        <iframe src="https://open.spotify.com/embed/track/1HNkqx9Ahdgi1Ixy2xkKkL?utm_source=generator"></iframe>
+
+    </div>
+
+    <div class="letter">
+
+        <h2>surat buat cipa cayang 💌</h2>
+
+        kadang aku mikir...<br>
+        lucu juga ya gimana seseorang bisa seberpengaruh itu ke hidup orang lain.<br><br>
+
+        dan orang itu adalah kamu.<br><br>
+
+        kamu bikin hal kecil terasa spesial.<br>
+        kamu bikin aku ngerti rasanya diperhatiin.<br>
+        kamu bikin aku nyaman jadi diri sendiri.<br><br>
+
+        mungkin aku bukan orang paling sempurna buat kamu.<br>
+        aku juga banyak kurangnya.<br>
+        tapi satu hal yang pasti...<br>
+        perasaan aku ke kamu selalu tulus.<br><br>
+
+        aku suka semua tentang kamu.<br>
+        cara kamu ngomong.<br>
+        cara kamu ketawa.<br>
+        bahkan hal random kecil yang mungkin kamu sendiri ga sadar.<br><br>
+
+        terima kasih ya udah hadir di hidup aku.<br>
+        terima kasih udah bertahan sejauh ini.<br><br>
+
+        i love you,<br>
+        more than words can explain ❤️
+
+    </div>
+
+</div>
+
+<script>
+
+function showLove(){
+    document.getElementById('hiddenMessage').style.display='block';
+}
+
+for(let i=0;i<40;i++){
+
+    let heart=document.createElement('div');
+
+    heart.classList.add('heart');
+    heart.innerHTML='❤';
+
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.fontSize=(Math.random()*20+10)+'px';
+    heart.style.animationDuration=(Math.random()*5+5)+'s';
+
+    document.body.appendChild(heart);
+}
+
+const stars=document.querySelector('.stars');
+
+for(let i=0;i<120;i++){
+
+    let star=document.createElement('div');
+
+    star.classList.add('star');
+
+    star.style.left=Math.random()*100+'vw';
+    star.style.top=Math.random()*100+'vh';
+
+    star.style.animationDuration=(Math.random()*3+2)+'s';
+
+    stars.appendChild(star);
+}
+
+</script>
+
+</body>
+</html>
